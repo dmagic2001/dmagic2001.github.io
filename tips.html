@@ -446,6 +446,14 @@
   footer .flinks{ margin-top:16px; display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:center; }
   footer .flinks a{ text-decoration:none; font-size:14.5px; font-weight:600; }
   footer .flinks a:hover{ color:var(--gold-bright); text-decoration:underline; }
+
+  /* ---------- tips v2 additions ---------- */
+  .howto .short{ color:var(--ink-soft); font-size:16px; margin-top:10px; }
+  .howto .short b{ color:var(--ink); }
+  .howto ol{ margin:12px 0 0; padding-left:22px; }
+  .howto ol li{ color:var(--ink-soft); font-size:16px; padding:3px 0; }
+  .howto .test, .howto .fix{ color:var(--ink-soft); font-size:16px; margin-top:14px; }
+  .howto .test b, .howto .fix b{ color:var(--ink); }
 </style>
 </head>
 <body>
@@ -520,50 +528,101 @@
     <div class="wrap">
       <p class="sec-kicker">Helpful Tips</p>
       <h1>Simple fixes, <span class="foil">in plain words</span></h1>
-      <p class="lede">The same tips I share with neighbors every day. Try these first — and if a problem is still there, that is what a visit is for.</p>
+      <p class="lede">The same fixes I walk neighbors through every day, written out step by step. Try these first. If a problem is still there after the steps, that is what a visit is for.</p>
     </div>
   </div>
 
   <section>
     <div class="wrap">
       <div class="services">
-        <article class="svc reveal" id="wifi-slow">
+        <article class="svc howto reveal" id="wifi-slow">
           <p class="sec-kicker" style="margin-bottom:8px;">Home Wi-Fi</p>
           <h3>Wi-Fi slow in one room?</h3>
-          <p>Put the router out in the open, up off the floor, near the middle of your home. Tucked in a corner or a closet, it cannot reach the far rooms.</p>
-          <p style="margin-top:10px;">Test it this way: stand next to the router and check the speed. Fast there and slow in one room means the signal is the problem — not your internet plan.</p>
+          <p class="short"><b>The short answer:</b> It is usually the router&rsquo;s spot, not your internet plan. About 5 minutes.</p>
+          <ol>
+            <li>Put the router out in the open, up off the floor, near the middle of your home. A router in a corner or a closet cannot reach the far rooms.</li>
+            <li>Keep it away from thick walls, big metal, and the microwave when you can.</li>
+            <li>Restart the router once: unplug it, count to 30, plug it back in, give it five minutes.</li>
+          </ol>
+          <p class="test"><b>Quick test:</b> Stand next to the router and run a speed check on your phone. Then run it again in the slow room. Fast next to the router and slow in the room means the signal is the problem, not your plan.</p>
+          <p class="fix"><b>If that did not fix it:</b> The house may need a second signal point, placed in the right spot. Guessing at boosters wastes money. This is chapter one of the Home Tech Guide, and it is a common visit.</p>
         </article>
-        <article class="svc reveal d1" id="restart-first">
+        <article class="svc howto reveal d1" id="restart-first">
           <p class="sec-kicker" style="margin-bottom:8px;">Computers &amp; Phones</p>
           <h3>Computer frozen or running slow?</h3>
-          <p>Save what you can. Close the app. Then restart the whole device — shut it all the way down, wait 30 seconds, and start it back up.</p>
-          <p style="margin-top:10px;">One real restart clears more small problems than any setting buried in a menu. A lot of computers have not truly restarted in months.</p>
+          <p class="short"><b>The short answer:</b> Do one true restart before you change any setting. About 5 minutes.</p>
+          <ol>
+            <li>Save what you can.</li>
+            <li>Close the app that is stuck.</li>
+            <li>Restart the whole device: shut it all the way down, wait 30 seconds, start it back up.</li>
+          </ol>
+          <p class="test"><b>Quick test:</b> If it comes back fast, a stuck program was the problem and you fixed it. A lot of computers have not truly restarted in months. Sleep is not a restart.</p>
+          <p class="fix"><b>If that did not fix it:</b> Still slow after a true restart points at something real: a nearly full drive, too many startup programs, or a drive starting to fail. The Home Tech Guide&rsquo;s slow computer chapter walks through each one in order.</p>
         </article>
-        <article class="svc reveal d2" id="locked-out">
-          <p class="sec-kicker" style="margin-bottom:8px;">Passwords</p>
-          <h3>Locked out of your account again?</h3>
-          <p>Use one password manager. Apple Passwords and Google Password Manager are already in your phone, free. The manager remembers every password, so you do not have to.</p>
-          <p style="margin-top:10px;">For a password you type by hand, use three words plus a number and a symbol — long beats complicated. Write the manager&rsquo;s main password on paper and keep it somewhere safe at home.</p>
-        </article>
-        <article class="svc reveal d3" id="scam-call">
+        <article class="svc howto reveal d2" id="scam-call">
           <p class="sec-kicker" style="margin-bottom:8px;">Staying Safe</p>
           <h3>A pop-up says your computer is infected?</h3>
-          <p>Stop. Do not call the number on the screen. Real tech help never calls you first, and real tech help never asks for gift cards. Ever.</p>
-          <p style="margin-top:10px;">Hang up. Close the window. If you are not sure, call a number you trust and ask before you do anything.</p>
+          <p class="short"><b>The short answer:</b> Do not call the number on the screen. Ever. This drill takes 60 seconds.</p>
+          <ol>
+            <li>Stop. Do not click anything in the pop-up, and do not call any number it shows.</li>
+            <li>Close the window. If it will not close, shut the computer down.</li>
+            <li>Real tech help never calls you first, never pops up a warning with a phone number, and never asks for gift cards. Ever.</li>
+            <li>If money or passwords were already shared, call your bank first, then call someone you trust.</li>
+          </ol>
+          <p class="test"><b>Quick test:</b> Ask one question: did this warning arrive with a phone number to call? Real protection software never does that. A phone number in a warning means the warning itself is the scam.</p>
+          <p class="fix"><b>If that did not fix it:</b> If the pop-ups keep coming back after a restart, the machine needs a cleanup. That is a visit, and it is exactly what the Scam Shield chapter of the Home Tech Guide covers for spotting the next one.</p>
         </article>
-        <article class="svc reveal" id="email-safety">
+        <article class="svc howto reveal d3" id="locked-out">
+          <p class="sec-kicker" style="margin-bottom:8px;">Passwords</p>
+          <h3>Locked out of your account again?</h3>
+          <p class="short"><b>The short answer:</b> Let a password manager remember, so you only remember one. About 10 minutes to set up.</p>
+          <ol>
+            <li>Use the manager already in your phone: Apple Passwords on iPhone, Google Password Manager on Android and Chrome. Both are free.</li>
+            <li>Move your passwords into it a few at a time, starting with email and banking.</li>
+            <li>For a password you type by hand, use three words plus a number and a symbol. Long beats complicated.</li>
+            <li>Write the manager&rsquo;s one main password on paper and keep it somewhere safe at home.</li>
+          </ol>
+          <p class="test"><b>Quick test:</b> You are set up right when you can say this: &ldquo;I know one password. My phone knows the rest.&rdquo;</p>
+          <p class="fix"><b>If that did not fix it:</b> If you are locked out of the email account itself, stop and get help before resetting anything. Email is the master key to every other account, and a wrong reset can lock you out of all of them. This is a visit I am glad to make.</p>
+        </article>
+        <article class="svc howto reveal" id="email-safety">
           <p class="sec-kicker" style="margin-bottom:8px;">Microsoft 365 &amp; Email</p>
           <h3>An email is pushing you to act fast?</h3>
-          <p>Slow down. Look at the sender&rsquo;s address. If it looks almost right, it is wrong — real companies do not rush you.</p>
-          <p style="margin-top:10px;">Then turn on two-step verification for your email. Your password is one lock. The second step is the second lock, and it stops most account break-ins cold.</p>
+          <p class="short"><b>The short answer:</b> Urgency is the tell. Slow down and check the sender. About 2 minutes.</p>
+          <ol>
+            <li>Read the sender&rsquo;s full address, not just the name. If it looks almost right, it is wrong.</li>
+            <li>Do not tap the button in the email. Open the company&rsquo;s app or type the address yourself.</li>
+            <li>Turn on two-step verification for your email. Your password is one lock. The second step is the second lock, and it stops most break-ins cold.</li>
+          </ol>
+          <p class="test"><b>Quick test:</b> Real companies do not rush you. Any message that needs you to act in the next ten minutes is asking you to skip the checking that would expose it.</p>
+          <p class="fix"><b>If that did not fix it:</b> If you already tapped and typed your password, change that password now from the real app, then turn on two-step verification. If it was your email password, treat it as urgent and call.</p>
         </article>
-        <article class="svc reveal d1" id="new-device">
+        <article class="svc howto reveal d1" id="new-device">
           <p class="sec-kicker" style="margin-bottom:8px;">Device Setup</p>
           <h3>New phone, tablet, or computer?</h3>
-          <p>Set it up in order: connect to Wi-Fi, run every update, sign in, and turn on backup. Skipping those steps is how photos and passwords get lost in the move.</p>
-          <p style="margin-top:10px;">Do them first, one time, and the device just works from day one.</p>
+          <p class="short"><b>The short answer:</b> Set it up in this order and the move goes smooth. About 30 minutes.</p>
+          <ol>
+            <li>Connect to Wi-Fi.</li>
+            <li>Run every update it offers, before you move anything.</li>
+            <li>Sign in to your accounts.</li>
+            <li>Turn on backup, and confirm it finished once before you wipe or trade the old device.</li>
+          </ol>
+          <p class="test"><b>Quick test:</b> Open your photos on the new device and find one from last week. If your photos, contacts, and passwords are all there, the move is done. If any one of the three is missing, the old device is not done yet. Do not erase it.</p>
+          <p class="fix"><b>If that did not fix it:</b> A half-moved device is the most common setup problem I see, and it is fixable as long as the old device still exists. Setup and training is one of my four services, and new clients get their first consultation free.</p>
         </article>
-        <!-- ADD NEW TIPS ABOVE THIS LINE: copy one <article class="svc"> block, give it a new id, and write the headline as the problem a person would type into Google. -->
+        <article class="svc howto reveal d2" id="photo-backup">
+          <p class="sec-kicker" style="margin-bottom:8px;">Photos &amp; Backup</p>
+          <h3>Make your photos survive your phone</h3>
+          <p class="short"><b>The short answer:</b> A photo that lives in one place is a photo you can lose. About 10 minutes.</p>
+          <ol>
+            <li>Turn on photo backup: iCloud Photos on iPhone, Google Photos on Android. Confirm it says it is caught up.</li>
+            <li>Once a month, plug the phone into a computer and copy the photos folder over. Boring works.</li>
+            <li>Keep one copy outside the house: a family member&rsquo;s computer, or a cloud account. Fire and theft take the phone and the drawer it sits in.</li>
+            <li>Test it once: find a photo from five years ago on the backup, not the phone.</li>
+          </ol>
+          <p class="test"><b>Quick test:</b> Ask: &ldquo;If my phone fell in a lake today, what would I still have?&rdquo; If the honest answer is &ldquo;not much,&rdquo; do step 1 tonight.</p>
+          <p class="fix"><b>If that did not fix it:</b> Sorting a big photo library and setting the backups to run themselves is a setup visit, and it is cheaper than the recovery services that may not recover anything. The Home Tech Guide&rsquo;s backup chapter covers the full routine.</p>
+        </article>
       </div>
     </div>
   </section>
