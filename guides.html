@@ -446,6 +446,25 @@
   footer .flinks{ margin-top:16px; display:flex; flex-wrap:wrap; gap:8px 20px; justify-content:center; }
   footer .flinks a{ text-decoration:none; font-size:14.5px; font-weight:600; }
   footer .flinks a:hover{ color:var(--gold-bright); text-decoration:underline; }
+
+  /* ---------- guides v2 additions ---------- */
+  .updated-note{ margin-top:14px; color:var(--gold); font-size:13px; letter-spacing:.22em; text-transform:uppercase; font-weight:700; }
+  .inside-h{ font-size:12.5px; letter-spacing:.24em; text-transform:uppercase; color:var(--gold); font-weight:700; margin-top:20px; }
+  .book ul.inside{ list-style:none; margin:10px 0 0; padding:0; }
+  .book ul.inside li{ color:var(--ink-soft); font-size:15px; padding:4px 0 4px 24px; position:relative; }
+  .book ul.inside li::before{ content:""; position:absolute; left:2px; top:12px; width:7px; height:7px; transform:rotate(45deg); background:var(--gold); }
+  .sample{ margin-top:18px; background:rgba(8,10,28,.45); border:1px solid var(--line-soft); border-radius:10px; padding:16px 18px; }
+  .sample .sample-h{ font-size:12.5px; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); font-weight:700; margin-bottom:8px; }
+  .sample p{ color:var(--ink-soft); font-size:15px; }
+  .sample p + p{ margin-top:10px; }
+  .book .get-line{ color:var(--ink-soft); font-size:15px; margin-top:16px; }
+  .book .get-line b{ color:var(--gold-bright); }
+  .book .btn-row{ display:flex; flex-direction:column; gap:10px; margin-top:auto; }
+  .faq-grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
+  @media (max-width:760px){ .faq-grid{ grid-template-columns:1fr; } }
+  .faq{ background:var(--panel-2); border:1px solid var(--line-soft); border-radius:var(--radius); padding:26px; }
+  .faq h3{ font-size:20px; color:var(--gold-bright); margin-bottom:8px; }
+  .faq p{ color:var(--ink-soft); font-size:15.5px; }
 </style>
 </head>
 <body>
@@ -520,7 +539,8 @@
     <div class="wrap">
       <p class="sec-kicker">Guides &amp; Resources</p>
       <h1>Guides &amp; <span class="foil">Resources</span></h1>
-      <p class="lede">Plain-English guides written by D&rsquo;Reil — two of them free. Keep them, share them, use them.</p>
+      <p class="lede">Plain-English guides written by D&rsquo;Reil McClain, from 15+ years of tech support and the home visits he runs across Indianapolis. Two are free. Keep them, share them, use them.</p>
+      <p class="updated-note">Guides updated December 2026</p>
     </div>
   </div>
 
@@ -531,21 +551,39 @@
           <div class="cover">
             <p class="ck">Free Guide</p>
             <h3>What AI Can Do for You</h3>
-            <p class="cpages">A beginner&rsquo;s guide in plain English</p>
+            <p class="cpages">A beginner&rsquo;s guide in plain English &middot; 18 pages</p>
           </div>
           <p class="price-line">Free</p>
-          <p class="desc">What AI is, what it can help with at home, how to stay safe, and how to try it for the first ten minutes — step by step, no jargon.</p>
+          <p class="desc">A beginner&rsquo;s guide to AI in plain English. For anyone who keeps hearing about AI and wants the honest version: what it is, what it is good for, and where to be careful.</p>
+          <p class="inside-h">What&rsquo;s inside</p>
+          <ul class="inside">
+            <li>What AI is, in plain words, and what it is not</li>
+            <li>Ten things it can actually do for you at home, with examples</li>
+            <li>How to stay safe: what never to type into a chatbot</li>
+            <li>Your first ten minutes: one small exercise that shows you what it can do</li>
+          </ul>
+          <div class="sample">
+            <p class="sample-h">Try the first exercise right now</p>
+            <p>Open any AI chat and type this: &ldquo;Explain my electric bill like I am smart but busy. Short sentences.&rdquo; Then ask it one follow-up question. That is the whole first lesson. The guide takes it from there.</p>
+          </div>
           <div class="spacer"></div>
           <a class="btn btn-gold" href="https://drive.google.com/file/d/1HZdzKIyX923bKzt377SvHaYrCZc9Lfq4/view" target="_blank" rel="noopener">Download free</a>
         </article>
         <article class="book reveal d1">
           <div class="cover">
             <p class="ck">Free Guide</p>
-            <h3>D Magic Cinema — Community Guide</h3>
-            <p class="cpages">For friends &amp; family</p>
+            <h3>D Magic Cinema, Community Guide</h3>
+            <p class="cpages">For friends &amp; family &middot; 4 pages</p>
           </div>
           <p class="price-line">Free</p>
-          <p class="desc">D Magic Cinema is D&rsquo;Reil&rsquo;s private movie library for friends and family — free for the people in it. This guide shows you how to sign in and start watching on your TV, phone, or tablet.</p>
+          <p class="desc">D Magic Cinema is D&rsquo;Reil&rsquo;s private movie library for friends and family, free for the people in it. Right now it holds 2,106 movies, 529 shows, and 2,465 live TV channels, running on the computer at his house.</p>
+          <p class="inside-h">What&rsquo;s inside</p>
+          <ul class="inside">
+            <li>How to sign in on your TV, phone, or tablet</li>
+            <li>Quick Connect: sign in with a code, no password typing on the TV</li>
+            <li>How to request a movie or a show and get a text when it lands</li>
+            <li>What to do when something will not play</li>
+          </ul>
           <div class="spacer"></div>
           <a class="btn btn-gold" href="https://drive.google.com/file/d/1bCcAUN4m0yGLG1F_Yr-aKqmqhgbRLyx-/view" target="_blank" rel="noopener">Download free</a>
         </article>
@@ -555,17 +593,64 @@
             <h3>D Magic Home Tech Guide</h3>
             <p class="cpages">Simple fixes &middot; setup checklists &middot; scam protection</p>
           </div>
-          <p class="price-line">$17</p>
-          <p class="desc">A computer help book for your home, written by D&rsquo;Reil — a computer engineer with 15+ years in tech, right here in Indianapolis. Inside: Wi-Fi that works, slow computer rescue, new device setup done right, email without the headaches, the Scam Shield, backup basics, and the 15-minute monthly checkup.</p>
+          <p class="price-line">$17 <small>Delivered to your email within 24 hours</small></p>
+          <p class="desc">The home computer help book. Simple fixes, setup checklists, and scam protection, written the way D&rsquo;Reil explains it on a visit.</p>
+          <p class="inside-h">What&rsquo;s inside</p>
+          <ul class="inside">
+            <li>Wi-Fi that works: placing the router, testing the signal, knowing when it is the plan and not the box</li>
+            <li>Slow computer rescue: the restart test, startup cleanup, and the signs a drive is failing</li>
+            <li>New device setup done right: the order that keeps photos and passwords safe in the move</li>
+            <li>Email without the headaches: two-step verification, junk mail control, spotting a fake</li>
+            <li>The Scam Shield: the pop-up drill, the phone call rules, and why real help never asks for gift cards</li>
+            <li>Backup basics: the four steps that make your photos survive your phone</li>
+            <li>The 15-minute monthly checkup: one short routine that keeps a home computer healthy</li>
+          </ul>
+          <div class="sample">
+            <p class="sample-h">Read one fix free, from the slow computer chapter</p>
+            <p>Save what you can. Close the app. Then restart the whole computer, all the way down, wait 30 seconds, and start it back up. If it comes back fast, the problem was a stuck program, and you just fixed it. If it is still slow after a true restart, that tells us something real, and the chapter walks you through what to check next.</p>
+          </div>
+          <p class="get-line">To get the guide: call or text <a href="tel:+13177629702">(317) 762-9702</a>, or book the free talk and ask for it. Payment by Cash App: <b>$DReilMcClain</b>.</p>
           <div class="spacer"></div>
-          <a class="btn btn-gold" href="book.html">Get the guide</a>
+          <div class="btn-row">
+            <a class="btn btn-gold" href="https://calendar.app.google/Vh8dKsui1jydZdMx9" target="_blank" rel="noopener">Book your free talk</a>
+            <a class="btn btn-ghost" href="tel:+13177629702">Call / text (317) 762-9702</a>
+          </div>
         </article>
       </div>
       <div class="shelf-board" aria-hidden="true"></div>
-      <p class="guides-note">To get the Home Tech Guide, book a free talk or a visit and ask for it — or call <a href="tel:+13177629702">(317) 762-9702</a>. Payment by Cash App: <b style="color:var(--gold-bright);">$DReilMcClain</b>. Your guide lands in your email within 24 hours.</p>
     </div>
   </section>
 
+  <section class="alt">
+    <div class="wrap">
+      <div class="sec-head reveal">
+        <p class="sec-kicker">FAQ</p>
+        <h2>Questions people ask</h2>
+      </div>
+      <div class="faq-grid">
+        <div class="faq reveal">
+          <h3>How does the Home Tech Guide get to me?</h3>
+          <p>It lands in your email within 24 hours of payment, as a file you can read on a phone, a tablet, or a computer, and print if you like paper.</p>
+        </div>
+        <div class="faq reveal d1">
+          <h3>How do I pay?</h3>
+          <p>Cash App: $DReilMcClain. That is the only payment name D Magic uses. Anyone asking you to pay a different name is not D Magic.</p>
+        </div>
+        <div class="faq reveal d2">
+          <h3>Does the guide cover Mac, or just Windows?</h3>
+          <p>Both. The fixes are written for Windows and Mac, and for iPhone and Android, with the differences named where they matter.</p>
+        </div>
+        <div class="faq reveal d3">
+          <h3>What if I try a fix and it does not work?</h3>
+          <p>That is what a visit is for. A home visit is $100 flat, per visit, not per hour. New clients get their first consultation free, one time. The guide&rsquo;s job is to save you that visit when the fix is simple, and to tell you honestly when it is not.</p>
+        </div>
+        <div class="faq reveal d4">
+          <h3>Are the free guides really free?</h3>
+          <p>Yes. No card, no signup wall. Download them, keep them, share them with family.</p>
+        </div>
+      </div>
+    </div>
+  </section>
 
 <!-- ================= CONTACT ================= -->
   <section id="contact">
